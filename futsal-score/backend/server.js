@@ -26,14 +26,17 @@ const MONGO_URI = process.env.MONGO_URI
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 
+
 const allowedOrigins = [
+  "https://z4-three.vercel.app",
   "https://frontend-puffinho11s-projects.vercel.app",
   "https://z4esporte.com",
   "https://www.z4esporte.com",
   "https://z4esporte.vercel.app",
   "http://localhost:5173",
-  "http://localhost",
+  "http://localhost"
 ]
+
 
 app.use(
   cors({
